@@ -60,11 +60,14 @@ I'm Reza, an aspiring Web Developer passionate about learning, building, and cre
 
 
 
+
 ## 🤝 Connect With Me
 
-- 🐙 GitHub: [@mrezarasa](https://github.com/mrezarasa)
-
-
+<p align="center">
+  <a href="https://github.com/mrezarasa">
+    <img src="./connect.svg" width="100%" alt="Let's Connect"/>
+  </a>
+</p>
 
 ---
 
