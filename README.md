@@ -58,9 +58,15 @@ I'm Reza, an aspiring Web Developer passionate about learning, building, and cre
 
 ---
 
+
 ## 🤝 Connect With Me
 
-[![GitHub](https://img.shields.io/badge/GitHub-mrezarasa-181717?style=for-the-badge&logo=github)](https://github.com/mrezarasa)
+<p align="left">
+  <a href="https://github.com/mrezarasa">
+    <img src="https://img.shields.io/badge/GitHub-mrezarasa-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
 
 ---
 
