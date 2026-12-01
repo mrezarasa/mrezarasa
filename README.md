@@ -1,52 +1,61 @@
 
 <div align="center">
 
-# Hi there, I'm Reza 👋
+# Hi, I'm Reza 👋
 
 ### Web Developer | Website Designer
 
-*A Heart Full of Dreams ⭐*
+*Learning, Building & Growing Every Day*
+
+⭐ A Heart Full of Dreams
 
 </div>
-
 
 ---
 
 ## 🧠 About Me
 
-I'm Reza, an aspiring Web Developer passionate about learning, building, and creating modern websites.
+Hello! I'm Reza, an aspiring Web Developer passionate about learning, building, and creating modern websites.
 
-- 🌱 Currently improving my skills in Web Development
+- 🌱 Currently improving my Web Development skills
 - 💻 Interested in Front-End and Back-End Development
-- 🎯 Working toward becoming a Full-Stack Developer
-- 🛠️ Learning through practice and real-world projects
-- 🚀 Always looking for new challenges and opportunities
+- 🎯 Working towards becoming a Full-Stack Developer
+- 🛠️ Learning through practice and personal projects
+- 🚀 Focused on building real-world web applications
 
 ---
 
 ## 📚 Currently Learning
 
-- HTML & CSS
 - JavaScript
 - PHP
-- WordPress
 - Responsive Web Design
+- WordPress Development
+- Front-End Development
 
 ---
-
 
 ## 🛠️ Tech Stack
 
-<p align="center">
-  <img src="./skills.svg" alt="Reza's Tech Stack" width="100%">
-</p>
+**Web Technologies**
 
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+
+**Tools & Platforms**
+
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white)
+![Elementor](https://img.shields.io/badge/Elementor-92003B?style=for-the-badge&logo=elementor&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
 ---
 
-## 🚀 Projects
+## 🚀 My Projects
 
-| Project | Description | Technology |
+| Project | Description | Technologies |
 |---|---|---|
 | Registration Form | Responsive registration form | HTML, CSS, Bootstrap |
 | Login Form | Interactive login form | HTML, CSS, JavaScript |
@@ -57,37 +66,26 @@ I'm Reza, an aspiring Web Developer passionate about learning, building, and cre
 ## 🎯 My Goals
 
 - Become a skilled Full-Stack Developer
+- Improve my JavaScript and PHP skills
 - Build useful and creative web applications
-- Improve my problem-solving skills
+- Develop problem-solving skills
 - Create real-world projects
-- Keep learning and growing every day
+- Keep learning and improving every day
 
 ---
-
-
-
 
 ## 🤝 Connect With Me
 
-<p align="center">
-  <a href="https://github.com/mrezarasa">
-    <img src="./connect.svg" width="100%" alt="Let's Connect"/>
-  </a>
-</p>
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-mrezarasa-181717?style=for-the-badge&logo=github)](https://github.com/mrezarasa)
+
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+<div align="center">
 
+*Always Learning • Always Building • Never Giving Up*
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mrezarasa&show_icons=true&theme=github_dark" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrezarasa&layout=compact&theme=github_dark" height="165" />
-</p>
-
-
-
-
-<p align="center">
-  <i>Always learning · Always building · Never giving up</i>
-</p>
+</div>
