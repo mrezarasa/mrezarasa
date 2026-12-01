@@ -27,7 +27,7 @@ I'm Reza, an aspiring Web Developer passionate about building websites, learning
 
 ---
 
-## 📂 Skill Domains
+## 📂 Development Skills
 
 <details>
 <summary><b>01 - Front-End Development</b></summary>
@@ -44,12 +44,12 @@ I'm Reza, an aspiring Web Developer passionate about building websites, learning
 <summary><b>02 - Back-End Development</b></summary>
 
 - PHP (Currently Learning)
-- Understanding Back-End Fundamentals
+- Back-End Fundamentals
 
 </details>
 
 <details>
-<summary><b>03 - CMS & Website Design</b></summary>
+<summary><b>03 - WordPress & Website Design</b></summary>
 
 - WordPress
 - Elementor
@@ -59,7 +59,7 @@ I'm Reza, an aspiring Web Developer passionate about building websites, learning
 </details>
 
 <details>
-<summary><b>04 - Development Tools</b></summary>
+<summary><b>04 - Tools & Platforms</b></summary>
 
 - Visual Studio Code
 - GitHub
@@ -77,7 +77,7 @@ I'm Reza, an aspiring Web Developer passionate about building websites, learning
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-**Programming**
+**Currently Learning**
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![PHP](https://img.shields.io/badge/PHP-Learning-777BB4?style=for-the-badge&logo=php&logoColor=white)
@@ -91,7 +91,7 @@ I'm Reza, an aspiring Web Developer passionate about building websites, learning
 
 ---
 
-## 🚀 Notable Projects
+## 🚀 My Projects
 
 | Project | Description | Technologies |
 |:---|:---|:---|
