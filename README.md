@@ -127,21 +127,6 @@ I'm Reza, an aspiring Web Developer passionate about building websites, learning
 
 ---
 
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=mrezarasa&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" width="49%" />
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mrezarasa&layout=compact&theme=github_dark&hide_border=true" width="41%" />
-
-</div>
-
-
-
 *Always Learning · Always Building · Never Giving Up*
 
 **The Journey Is Just Beginning.**
