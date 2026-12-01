@@ -1,8 +1,14 @@
+
+<div align="center">
+
 # Hi there, I'm Reza 👋
 
 ### Web Developer | Website Designer
 
-*A Heart Full of Dreams* 🌟
+*A Heart Full of Dreams ⭐*
+
+</div>
+
 
 ---
 
