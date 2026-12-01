@@ -5,9 +5,16 @@
 
 ### Web Developer | Website Designer
 
-*Learning, Building & Growing Every Day*
+Building my skills, one project at a time.
 
-⭐ A Heart Full of Dreams
+⭐ **A Heart Full of Dreams**
+
+<br/>
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 
 </div>
 
@@ -15,33 +22,36 @@
 
 ## 🧠 About Me
 
-Hello! I'm Reza, an aspiring Web Developer passionate about learning, building, and creating modern websites.
+Hello! I'm Reza, an aspiring Web Developer who enjoys learning, building, and creating modern websites.
 
-- 🌱 Currently improving my Web Development skills
+- 🌱 Improving my skills in Web Development
 - 💻 Interested in Front-End and Back-End Development
 - 🎯 Working towards becoming a Full-Stack Developer
-- 🛠️ Learning through practice and personal projects
-- 🚀 Focused on building real-world web applications
+- 🛠️ Learning by building practical projects
+- 🚀 Focused on continuous learning and improvement
 
 ---
 
-## 📚 Currently Learning
+## 📚 Learning Journey
 
-- JavaScript
-- PHP
-- Responsive Web Design
-- WordPress Development
-- Front-End Development
+Currently focusing on:
+
+| Technology | Focus |
+|---|---|
+| JavaScript | Programming fundamentals |
+| PHP | Back-End fundamentals |
+| HTML & CSS | Website structure and styling |
+| Responsive Design | Mobile-friendly websites |
+| WordPress | Website development |
 
 ---
 
 ## 🛠️ Tech Stack
 
-**Web Technologies**
+**Web Development**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 
 **Tools & Platforms**
@@ -51,26 +61,34 @@ Hello! I'm Reza, an aspiring Web Developer passionate about learning, building, 
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
+**Currently Learning**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-Learning-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-Learning-777BB4?style=flat-square&logo=php&logoColor=white)
+
 ---
 
-## 🚀 My Projects
+## 🚀 Featured Projects
 
-| Project | Description | Technologies |
-|---|---|---|
-| Registration Form | Responsive registration form | HTML, CSS, Bootstrap |
-| Login Form | Interactive login form | HTML, CSS, JavaScript |
-| Dr. Ayat | Dental clinic website | WordPress, Elementor |
+### 📝 Registration Form
+A responsive registration form built with HTML, CSS and Bootstrap.
+
+### 🔐 Login Form
+An interactive login form using HTML, CSS and JavaScript.
+
+### 🦷 Dr. Ayat
+A dental clinic website designed with WordPress and Elementor.
 
 ---
 
 ## 🎯 My Goals
 
 - Become a skilled Full-Stack Developer
-- Improve my JavaScript and PHP skills
+- Strengthen my JavaScript and PHP knowledge
 - Build useful and creative web applications
-- Develop problem-solving skills
-- Create real-world projects
-- Keep learning and improving every day
+- Improve problem-solving skills
+- Create more real-world projects
+- Keep learning and growing every day
 
 ---
 
@@ -86,6 +104,8 @@ Hello! I'm Reza, an aspiring Web Developer passionate about learning, building, 
 
 <div align="center">
 
-*Always Learning • Always Building • Never Giving Up*
+**Always Learning · Always Building · Never Giving Up**
+
+*The journey is just beginning.*
 
 </div>
