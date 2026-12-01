@@ -1,7 +1,7 @@
 
 <div align="center">
 
-# Hi, I'm Reza 👋
+# Hello, I'm Reza 👋
 
 ### Web Developer | Website Designer
 
