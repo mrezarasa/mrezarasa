@@ -5,8 +5,6 @@
 
 ### Web Developer | Website Designer
 
-*Learning • Building • Growing*
-
 ⭐ A Heart Full of Dreams
 
 [![GitHub](https://img.shields.io/badge/GitHub-mrezarasa-181717?style=for-the-badge&logo=github)](https://github.com/mrezarasa)
@@ -123,9 +121,6 @@ I'm Reza, an aspiring Web Developer passionate about building websites, learning
 ---
 
 <div align="center">
-
-
----
 
 *Always Learning · Always Building · Never Giving Up*
 
