@@ -5,8 +5,6 @@
 
 ### Web Developer | Website Designer
 
- A Heart Full of Dreams ⭐
-
 [![GitHub](https://img.shields.io/badge/GitHub-mrezarasa-181717?style=for-the-badge&logo=github)](https://github.com/mrezarasa)
 
 </div>
