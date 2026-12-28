@@ -91,11 +91,8 @@ I'm Reza, an aspiring Web Developer passionate about building websites, learning
 ## 🚀 My Projects
 
 | Project | Description | Technologies |
-|:---|:---|:---|
-| 📝 Registration Form | Responsive registration form | HTML, CSS, Bootstrap |
-| 🔐 Login Form | Interactive login form | HTML, CSS, JavaScript |
-| 🦷 Dr. Ayat | Dental clinic website | WordPress, Elementor |
-
+|---|---|---|
+| [Registration Form](https://github.com/mrezarasa/Signup-form) | Responsive registration form ([Live Demo](https://mrezarasa.github.io/Signup-form/)) | HTML, CSS, Bootstrap, JavaScript |
 ---
 
 ## 🎯 My Goals
