@@ -1,10 +1,10 @@
-
-<div align="center">
+ <div align="center">
 
 # Hello, I'm Reza RaSa 👋
 
 ### Web Developer | Website Designer
 
+**A Heart Full of Dreams**
 
 [![GitHub](https://img.shields.io/badge/GitHub-mrezarasa-181717?style=for-the-badge&logo=github)](https://github.com/mrezarasa)
 
@@ -21,48 +21,6 @@ I'm Reza, an aspiring Web Developer passionate about building websites, learning
 - 🎯 Working towards becoming a Full-Stack Developer
 - 🛠️ Learning through practice and personal projects
 - 🚀 Focused on continuous growth and improvement
-
----
-
-## 📂 Development Skills
-
-<details>
-<summary><b>01 - Front-End Development</b></summary>
-
-- HTML5
-- CSS3
-- Responsive Web Design
-- Bootstrap
-- JavaScript (Currently Learning)
-
-</details>
-
-<details>
-<summary><b>02 - Back-End Development</b></summary>
-
-- PHP (Currently Learning)
-- Back-End Fundamentals
-
-</details>
-
-<details>
-<summary><b>03 - WordPress & Website Design</b></summary>
-
-- WordPress
-- Elementor
-- Website Customization
-- Theme Configuration
-
-</details>
-
-<details>
-<summary><b>04 - Tools & Platforms</b></summary>
-
-- Visual Studio Code
-- GitHub
-- GitHub Desktop
-
-</details>
 
 ---
 
@@ -93,6 +51,7 @@ I'm Reza, an aspiring Web Developer passionate about building websites, learning
 | Project | Description | Technologies |
 |---|---|---|
 | [Registration Form](https://github.com/mrezarasa/Signup-form) | Responsive registration form ([Live Demo](https://mrezarasa.github.io/Signup-form/)) | HTML, CSS, Bootstrap, JavaScript |
+
 ---
 
 ## 🎯 My Goals
@@ -108,11 +67,7 @@ I'm Reza, an aspiring Web Developer passionate about building websites, learning
 
 ## 🤝 Connect With Me
 
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/Visit_My_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mrezarasa)
-
-</div>
+- 📧 Email: [Your Email](mailto:YOUR_EMAIL)
 
 ---
 
