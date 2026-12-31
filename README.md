@@ -67,7 +67,7 @@ I'm Reza, an aspiring Web Developer passionate about building websites, learning
 
 ## 🤝 Connect With Me
 
-- 📧 Email: [Your Email](mailto:YOUR_EMAIL)
+- 📧 Email: [Your Email](agharasarasai@gmail.com)
 
 ---
 
